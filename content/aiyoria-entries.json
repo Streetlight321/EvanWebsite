@@ -1,0 +1,17 @@
+[
+  {
+    "title": "The World of Aiyoria",
+    "category": "Overview",
+    "body": "Aiyoria is a placeholder for the world you're about to build. Replace this paragraph with an introduction — the shape of the land, the feel of the air, the first thing a traveler would notice walking in.\n\nUse the entries on the left to add locations, characters, or pieces of lore. Each entry is a single object in content/aiyoria-entries.json — copy one and edit it to add a new one."
+  },
+  {
+    "title": "A Character (Placeholder)",
+    "category": "Character",
+    "body": "Placeholder character entry. Describe who they are, what they want, and what they fear.\n\nKeep paragraphs short and atmospheric — this is a book, not a wiki."
+  },
+  {
+    "title": "A Location (Placeholder)",
+    "category": "Location",
+    "body": "Placeholder location entry. Describe the place — what it looks like, what happened there, why it matters.\n\nReplace this body with your own writing when ready."
+  }
+]

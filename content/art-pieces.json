@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Untitled Pixel Study",
+    "category": "pixel",
+    "medium": "Pixel Art",
+    "description": "Placeholder description. Replace with notes on the piece — when you made it, what you were going for.",
+    "image": "",
+    "alt": "",
+    "year": 2025
+  },
+  {
+    "title": "Sketchbook Page",
+    "category": "physical",
+    "medium": "Ink on paper",
+    "description": "Placeholder description. Photo of a physical piece — replace the image path when you upload it.",
+    "image": "",
+    "alt": "",
+    "year": 2025
+  },
+  {
+    "title": "Tiny Scene",
+    "category": "pixel",
+    "medium": "Pixel Art",
+    "description": "Placeholder description for a small pixel scene. Edit content/art-pieces.json to add new pieces.",
+    "image": "",
+    "alt": "",
+    "year": 2025
+  },
+  {
+    "title": "Painting (Placeholder)",
+    "category": "physical",
+    "medium": "Acrylic on canvas",
+    "description": "Placeholder description. Add medium, dimensions, and a short note about the piece.",
+    "image": "",
+    "alt": "",
+    "year": 2024
+  },
+  {
+    "title": "Character Sprite",
+    "category": "pixel",
+    "medium": "Pixel Art",
+    "description": "Placeholder description. A character sprite — likely from the New Game project once that's underway.",
+    "image": "",
+    "alt": "",
+    "year": 2025
+  },
+  {
+    "title": "Field Study",
+    "category": "physical",
+    "medium": "Graphite",
+    "description": "Placeholder description. A quick study from life — keep these in rotation as the gallery grows.",
+    "image": "",
+    "alt": "",
+    "year": 2024
+  }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evan Peterman — Creative Projects</title>
+  <meta name="description" content="Creative projects, worldbuilding, and art by Evan Peterman." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============= HEADER ============= -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">Evan Peterman</a>
+
+      <nav class="nav-menu" aria-label="Main navigation">
+        <button class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown">
+          Creative Projects <span class="chevron" aria-hidden="true">▾</span>
+        </button>
+        <ul class="nav-dropdown" id="nav-dropdown" role="menu">
+          <li role="none"><a role="menuitem" href="aiyoria.html">Aiyoria</a></li>
+          <li role="none"><a role="menuitem" href="art.html">Art</a></li>
+          <li role="none"><a role="menuitem" href="new-game.html">New Game</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============= MAIN ============= -->
+  <main>
+
+    <!-- Hero -->
+    <section class="hero container">
+      <h1>Evan Peterman</h1>
+      <div class="accent-line"></div>
+      <p class="tagline">Creative projects, worldbuilding, and art.</p>
+      <!-- TODO: edit tagline above -->
+    </section>
+
+    <!-- Featured projects -->
+    <section class="section container" aria-labelledby="featured-heading">
+      <h2 id="featured-heading" style="text-align:center; margin-bottom: var(--space-md);">Projects</h2>
+      <div class="feature-grid">
+        <a href="aiyoria.html" class="feature-card">
+          <h3>Aiyoria</h3>
+          <p>A book of original art and worldbuilding — a place, a people, a mythology in progress.</p>
+          <span class="arrow">Enter →</span>
+        </a>
+
+        <a href="art.html" class="feature-card">
+          <h3>Art</h3>
+          <p>A growing gallery of pixel art and photographs of physical pieces.</p>
+          <span class="arrow">View gallery →</span>
+        </a>
+
+        <a href="new-game.html" class="feature-card">
+          <h3>New Game</h3>
+          <p>A future project — coming soon.</p>
+          <span class="arrow">Coming soon →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About snippet -->
+    <section class="section container">
+      <div class="about-snippet">
+        <h2>About</h2>
+        <p>
+          <!-- TODO: replace with your own bio -->
+          A short placeholder bio. Evan makes things — pictures, worlds, and (soon) games.
+          Replace this paragraph with whatever feels right when you're ready.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Evan Peterman. All work shown is original.</p>
+      <p>
+        <!-- TODO: add real links -->
+        <a href="#" aria-label="Contact">Contact</a> ·
+        <a href="#" aria-label="Social">Social</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/main.js"></script>
+</body>
+</html>

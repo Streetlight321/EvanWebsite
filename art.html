@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art — Evan Peterman</title>
+  <meta name="description" content="A gallery of pixel art and physical art by Evan Peterman." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">Evan Peterman</a>
+      <nav class="nav-menu" aria-label="Main navigation">
+        <button class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown">
+          Creative Projects <span class="chevron" aria-hidden="true">▾</span>
+        </button>
+        <ul class="nav-dropdown" id="nav-dropdown" role="menu">
+          <li role="none"><a role="menuitem" href="aiyoria.html">Aiyoria</a></li>
+          <li role="none"><a role="menuitem" href="art.html">Art</a></li>
+          <li role="none"><a role="menuitem" href="new-game.html">New Game</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-header container">
+      <h1>Art</h1>
+      <p class="subtitle">Pixel art &amp; photographs of physical pieces.</p>
+    </section>
+
+    <div class="container">
+
+      <!-- Filter chips -->
+      <div class="filter-chips" role="tablist" aria-label="Filter art">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="pixel">Pixel Art</button>
+        <button class="chip" data-filter="physical">Physical Art</button>
+      </div>
+
+      <!-- Gallery (populated from content/art-pieces.json) -->
+      <section class="art-grid" id="art-grid" aria-label="Art gallery">
+        <p class="empty-msg"><em>Loading gallery…</em></p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Lightbox modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork detail">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img"></div>
+      <div class="lightbox-info"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Evan Peterman. All work shown is original.</p>
+      <p>
+        <a href="#" aria-label="Contact">Contact</a> ·
+        <a href="#" aria-label="Social">Social</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/main.js"></script>
+</body>
+</html>
